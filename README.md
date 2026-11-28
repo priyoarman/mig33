@@ -2,7 +2,9 @@
 
 A Twitter/X-style social feed built with Next.js (App Router), TypeScript, MongoDB, and Socket.IO. Users can post updates with images or GIFs, follow other users, comment, like, repost, message each other in real time, and get browser push notifications.
 
-**Live demo:** https://mig33.vercel.app/
+**Live Demo:** https://mig33.vercel.app/
+
+https://github.com/user-attachments/assets/d247872b-015f-423e-88a6-c80fb9645d10
 
 > **Note on production behavior:** the hosted demo runs on Vercel's standard serverless deployment, so the Socket.IO layer described below is not attached in that environment (see [Deployment](#deployment)). Real-time features fall back to polling on the live demo; they run at full speed when self-hosted or run locally.
 
